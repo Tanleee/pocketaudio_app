@@ -1,0 +1,6 @@
+{
+  "name": "PocketAudio",
+  "description": "Local WiFi controller, 44.1 kHz PCM mono WAV transcoder, and 240x320 RGB565 TFT wallpaper studio for ESP32 PocketAudio players.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

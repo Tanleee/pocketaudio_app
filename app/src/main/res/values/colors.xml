@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pocket_bg">#FF262624</color>
+    <color name="pocket_surface">#FF30302E</color>
+    <color name="pocket_border">#FF3D3D3A</color>
+    <color name="pocket_amber">#FFFBBF24</color>
+    <color name="pocket_amber_light">#FFFCD34D</color>
+    <color name="pocket_text_primary">#FFF5F4EF</color>
+    <color name="pocket_text_secondary">#FFA8A69E</color>
+    <color name="pocket_good">#FF34D399</color>
+    <color name="pocket_error">#FFFB7185</color>
+</resources>

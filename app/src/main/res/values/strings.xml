@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">PocketAudio</string>
+    <string name="tab_player">Player</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_upload">Upload</string>
+    <string name="settings_title">Settings</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_disconnected_retrying">Disconnected - retrying...</string>
+    <string name="searching_device">Searching for your PocketAudio on this WiFi...</string>
+    <string name="device_not_found">Device not found</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_enter_ip_manually">Enter IP manually</string>
+    <string name="banner_connect_wifi">Connect your phone to the same WiFi as the player</string>
+    <string name="banner_c3_offline">Player is not responding (ESP32-C3 offline)</string>
+    <string name="bt_no_speaker_warning">No Bluetooth speaker connected - pair one on the player\'s screen.</string>
+    <string name="library_empty">No tracks on the SD card yet. Go to Upload to add some.</string>
+    <string name="upload_music_tab">Music</string>
+    <string name="upload_wallpaper_tab">Wallpaper</string>
+    <string name="btn_choose_audio">Choose audio file</string>
+    <string name="btn_choose_image">Choose image</string>
+    <string name="btn_send_to_player">Send to player</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="err_not_enough_sd_space">Not enough space on the SD card</string>
+    <string name="err_upload_interrupted">Upload interrupted. Check that the player is on the same WiFi, then retry.</string>
+    <string name="msg_wallpaper_sent">Wallpaper sent</string>
+    <string name="label_dithering">Floyd-Steinberg dithering</string>
+    <string name="label_volume">Volume</string>
+    <string name="label_brightness">Screen brightness</string>
+    <string name="settings_disconnect">Disconnect / Find another device</string>
+    <string name="settings_manual_ip">Manual IP address</string>
+    <string name="settings_demo_mode">Demo mode</string>
+    <string name="settings_about">About</string>
+</resources>
